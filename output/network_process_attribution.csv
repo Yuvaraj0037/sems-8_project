@@ -1,0 +1,5 @@
+process_path,operation,event_count
+/Device/HarddiskVolume1/lwabeat//lwabeat.exe,MESSAGE,143613
+/Device/HarddiskVolume1/lwabeat//lwabeat.exe,START,39
+UNKNOWN,START,1
+/Device/HarddiskVolume1/Windows/SYSTEM32/cmd.exe,START,1

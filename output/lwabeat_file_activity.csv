@@ -1,0 +1,26 @@
+operation,file_path,event_count
+CREATE,/Device/HarddiskVolume1/ProgramData/lwa/.winlogbeat.yml.new,285362
+RENAME,/Device/HarddiskVolume1/ProgramData/lwa/.winlogbeat.yml.new,137576
+WRITE,/Device/HarddiskVolume1/lwabeat/logs/agent.log,104063
+WRITE,/Device/HarddiskVolume1/ProgramData/lwa/.winlogbeat.yml,98940
+WRITE,/Device/HarddiskVolume1/$LogFile,68332
+WRITE,,42047
+WRITE,/Device/HarddiskVolume1/lwabeat/logs/lwabeat,27506
+RENAME,/Device/HarddiskVolume1/ProgramData/lwa/.winlogbeat.yml,3171
+RENAME,,1921
+WRITE,/Device/HarddiskVolume1/ProgramData/lwa/.winlogbeat.yml.new,1817
+CREATE,/Device/HarddiskVolume1/lwabeat/logs/lwabeat,10
+RENAME,/Device/HarddiskVolume1/lwabeat/logs/lwabeat.1,6
+RENAME,/Device/HarddiskVolume1/lwabeat/logs/lwabeat.2,4
+RENAME,/Device/HarddiskVolume1/lwabeat/logs/lwabeat,4
+RENAME,/Device/HarddiskVolume1/lwabeat/logs/lwabeat.3,2
+RENAME,/Device/HarddiskVolume1/lwabeat/logs/lwabeat.4,2
+WRITE,/Device/HarddiskVolume1/ProgramData/Microsoft/Diagnosis/DownloadedSettings/telemetry.ASM-WindowsDefault.json.new,1
+RENAME,/Device/HarddiskVolume1/Program Files/Windows NT/Accessories/en-US/wordpad.exe.mui,1
+RENAME,/Device/HarddiskVolume1/Windows/System32/Winevt/Logs/Archive-Security-2019-09-24-09-01-27-735.evtx,1
+RENAME,/Device/HarddiskVolume1/Users/zleazer/AppData/Local/Temp/CVRC117.tmp.cvr,1
+RENAME,/Device/HarddiskVolume1/Users/zleazer/AppData/Local/Microsoft/Group Policy/History/{5402C24B-C8CE-4DCB-AC9A-8CA87A2AC587}/S-1-5-21-4190936083-3304963419-1584388968-3346/Preferences/Registry/Registry.xml,1
+RENAME,/Device/HarddiskVolume1/documents/Injury-Flotilla-V.9.docx,1
+RENAME,/Device/HarddiskVolume1/lwabeat/logs/lwabeat.6,1
+RENAME,/Device/HarddiskVolume1/ncr/mantra/lib/dnspython-1.11.1/build/lib/dns/rdtypes/ANY/NSEC3PARAM.py,1
+RENAME,/Device/HarddiskVolume1/Users/zleazer/AppData/Local/Microsoft/Windows/INetCache/Content.Word/~WRS{C3AC283E-5A37-4C50-80E3-B02CD8970296}.tmp,1

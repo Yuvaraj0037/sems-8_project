@@ -1,0 +1,597 @@
+process_uuid,process_path,command_line,process_category
+0124d2fe-1983-4e8c-ac86-b6d32ca4c4c6,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+013f0f04-0584-4920-825e-0019a69d469b,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+01c6eb06-e6df-4e95-a806-2bca1b8fa0ee,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+02610d24-8961-4a42-8624-7ce97743e3f7,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,"""//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe"" -marionette -profile C:/Users/zleazer/AppData/Local/Temp/rust_mozprofile.MWzEH4NQsGqT",FIREFOX
+05838b9c-6446-4f6c-81e3-f4291418cde4,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+07a9db2a-2cf5-471a-8aae-73b279a9cbc1,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+08342827-4fe0-454f-9ee5-acdf4a5e7c8a,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+08cb62d8-1ad4-4c08-b6e1-ebf9ff088791,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+0f61f8dc-6eff-491f-89b6-7f7656115892,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+111398c6-a90f-4b64-b394-98bb1ab32d77,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+113773f6-a0ce-4dd5-8cf1-f55602c34a15,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+11b12bfd-a852-4d82-9028-b8b47d3a737e,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+16697217-0e4f-4e50-97f8-ec1f06280204,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+16e1f9cf-a6c7-4046-b206-3efa9c3e7a28,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+1954799a-5bbf-46c8-a982-400606dc1034,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,"C:/Windows/SYSTEM32/cmd.exe /c ""C:/ncr/DeleteArchiveSecurity.bat""",FIREFOX
+1acc22f9-1f8e-47d8-8c58-f66d1e8c98c2,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+1cce4e7e-6a41-476a-b863-36f4aeed1caf,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+1cdfd0f3-1c06-4a40-9db7-b2e88d8d5eb8,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,C:/Windows/SysNative/qwinsta.exe  zleazer /server 142.20.61.195,FIREFOX
+1e1f1881-373d-4278-9634-f8dc48306c72,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+1f3ce4c2-4a06-413b-93dd-3fcc8161b521,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+1f53c0d1-b989-4f97-ac9f-6614de7b7181,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+1fbb7c83-e506-46c7-abab-2c696870b526,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+206128b1-fe98-4ac4-9c67-9644ada0d670,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+234fd49e-e69d-4be0-9789-607afc0b41ae,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+241008f1-565d-4d9b-b539-112651b79725,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+2516446c-b254-46b6-8f1c-fbf670d0c75b,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,/??/C:/Windows/system32/conhost.exe 0xffffffff -ForceV1,FIREFOX
+25b7f71f-373d-4384-811a-f24ead6f4e28,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,"""//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe"" -marionette -profile C:/Users/zleazer/AppData/Local/Temp/rust_mozprofile.HZlH0gWLiMDu",FIREFOX
+25dae9ee-37fc-43c4-bfae-9dc6a96f2cc7,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+2655ed25-98b5-401b-bb9f-4de301c89c93,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+26bc3f4e-6639-4a2a-aaf9-5fe8d444f987,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+2851ff77-cba7-4dfc-a812-2cc2b45f2d97,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+28cb654b-ea5f-4b75-8ff9-e85d85a06e67,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+2939c213-d2c0-4314-b687-72e6b2ddd6fc,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+29e82180-2c34-43f7-8823-8b7448da9b5b,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+2be0d2d7-a7e3-4497-b644-bd3217f01e60,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,"""//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe"" -marionette -profile C:/Users/zleazer/AppData/Local/Temp/rust_mozprofile.xrB6NULJBy79",FIREFOX
+2c8a7477-6afa-4529-bea6-3ddf0923a989,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,cmd.exe  /c netstat -n ,FIREFOX
+2e35da8e-8fb3-4034-bc75-87439fb79c24,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+30241647-5254-4ca0-8224-c5a6a66d7515,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+30291aed-98ab-4edf-b365-f0ae4f85ff4c,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+30cbe745-171c-47dc-9e51-419546388485,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+345e8098-5c8b-457c-b0a1-6b637ec4d548,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+346c2d82-1c9a-4b1a-82d6-dc8ac4e288a7,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+34aa39d2-4003-4bbe-bca1-65accd660010,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+36794bc9-2285-48ba-a002-0e3921d23e21,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+36d64281-2609-40f3-9a63-2206ca937b26,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,ping -w 2000 -n 2 127.0.0.1,FIREFOX
+378c8a91-37ec-49b1-abe7-a1e339dc32fc,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+38762749-46ae-4cd3-a056-effd475f93be,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+38f74045-b594-4331-802f-da5ec8abbdb7,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,netstat  -n ,FIREFOX
+390d8136-df26-4210-a915-e1d8c23384a2,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+39a76ef4-57d3-4892-a1a6-3f55119180ee,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+3c874ed6-4997-4ebd-a84c-e3f278f8cc77,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+3d644966-d1b0-4d91-8f36-3b4b951a0007,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+3e38de26-34f8-408c-9cc0-924ab533867b,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+40cb3182-2a2c-4640-8a0b-46308cc9d291,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+438c4b6c-d033-4c61-b689-9cf2529f7bba,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+43a36304-a8be-4d04-98a0-fe78fb289b03,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+43d24683-a07e-42df-9be6-07562a3a4254,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+45489cc7-7b76-4bd6-8374-a58aa812b440,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+46fe9059-bc45-470b-9d90-522af86365b3,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+4860f127-2c3f-4ef4-b384-8c53aa105a0e,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+48c102a2-95bd-4385-af4f-bf2956b9c5d2,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+4961c43f-b8ed-447c-9c67-70e291a953dc,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+4a4e147d-0b01-4569-b29c-b14519c891be,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,"""//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe"" -marionette -profile C:/Users/zleazer/AppData/Local/Temp/rust_mozprofile.TrB0IawZbmJ4",FIREFOX
+4b9d97b0-2848-40b4-b50e-77546de5b701,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+4e95374e-08d7-4f98-84ba-77ef3fc2e123,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+512e686e-f0f3-4f68-809b-08e8ba446179,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+5209ce5a-a2f3-4f62-97d4-7d805c32e0fb,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+5298a3c7-c63c-4567-ae97-9e39c34289b1,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,"""//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe"" -marionette -profile C:/Users/zleazer/AppData/Local/Temp/rust_mozprofile.gYQTLhFJJn3t",FIREFOX
+53b653ac-b04f-4585-95c5-b939833b686e,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+54af845e-f296-45a0-9dd8-29dc21c93ebe,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+5752801d-f58b-4c15-964d-79ca303e32e4,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+57d53108-fc0a-42c4-b41e-750e9bd8d5a5,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+599f3750-ca8c-44ff-8d19-0559298c1ba2,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,"""//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe"" -marionette -profile C:/Users/zleazer/AppData/Local/Temp/rust_mozprofile.Hmai37dZZ0AH",FIREFOX
+5a20b83a-1f7f-426e-af4a-75245d928e7e,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,netstat  -n ,FIREFOX
+5b14cefd-5d6e-40ac-84aa-1d4b85cba444,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+5ebc5025-2e42-4207-9862-be6e7609da65,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+6051b92e-ae95-4d89-8d26-085be4631aa8,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+60d47ee2-cf9f-4b28-a20d-288d12c0d8e5,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+63863a5a-b073-4f3a-9a82-ffb8b628e909,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+64887485-7343-4c7f-b0a2-9da850e64940,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,C:/Windows/SysNative/qwinsta.exe  zleazer /server 142.20.61.187,FIREFOX
+66703ef8-1c22-4857-91be-555ffb350612,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+66b0b420-2a6b-4a89-9e23-e3fe0da3e930,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+679c0877-b824-4c2a-8dbf-21fd02f9ab8c,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+6a65ba51-3c01-4ac5-8a5c-b393294a416e,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+6ac784a0-009e-4d59-8174-5a9333e56287,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+6cbb1665-6d45-4cc1-a3fb-7f41e95f69da,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+6ec1236e-782f-4956-a99b-851dc505cc3e,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+6f4815ba-3593-49a3-88fa-95304fde4f75,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+6fd7e0ab-7599-491c-a0f3-e55d4d7ef82b,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+6fdd8d09-1bc9-4c2f-b2ff-6e4af0696f1e,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+711fe36a-9f2e-40f0-8da6-e68f42ba95ec,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+7127d85d-3fb6-4d80-b0cc-b8a369845e9f,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,"""//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe"" -marionette -profile C:/Users/zleazer/AppData/Local/Temp/rust_mozprofile.xLuajYraG2T8",FIREFOX
+718b5d4e-99a2-4979-a761-f0e2ccedce46,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,"C:/Windows/system32/cmd.exe /c ""C:/Windows/SysNative/qwinsta.exe zleazer /server 142.20.61.192""",FIREFOX
+7398bd10-720d-40bd-9d23-dbea3cd5c4b7,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+73ec02e9-62ef-40d0-9194-3201fb691c2c,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+745291a1-a7b3-4a5c-a7b6-b4e272ab2336,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+77c0a4bf-4ed8-4c56-ac49-7b998d6d60f0,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+786c8e1b-0d5e-4715-9624-8acc380079bf,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+7ee8bedc-5cf4-4589-955c-cb9311eba5ca,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+805adfe8-6dde-4100-bb81-da5b1a37e732,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+81e07302-8642-41d5-bba0-a46be9709cf6,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,"""//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe"" -marionette -profile C:/Users/zleazer/AppData/Local/Temp/rust_mozprofile.cQ8uuD1fL359",FIREFOX
+882c2c05-e857-407d-aedc-d3dd9fa3e4aa,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+88a28c61-2dd8-4502-8e2d-cba2e9ca855c,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+8e4850e2-e0c7-48c2-abf5-2c68c6655e93,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,/??/C:/Windows/system32/conhost.exe 0xffffffff -ForceV1,FIREFOX
+8f9de70c-688b-48c2-9db1-72f212feb47a,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+91248b50-9bd1-40f2-adf4-fd63243a53a2,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+9160dece-0e07-4b44-9584-c9539d2c68f1,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+92b121e6-0e21-4b01-a786-85d7277d7032,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+92bdd377-6d61-4e5b-b106-1a03bedfe877,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+92f16a9b-d313-4044-a987-c34d300fc0b4,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,"""//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe"" -marionette -profile C:/Users/zleazer/AppData/Local/Temp/rust_mozprofile.8GmJgW5oREOm",FIREFOX
+932b4d9a-81a6-4f08-a65a-79e0d6d3cb6d,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+9402eac3-fc85-4455-8d1f-757059e7c111,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,C:/Windows/SysNative/qwinsta.exe  zleazer /server 142.20.61.195,FIREFOX
+9513b5f7-4c85-447f-96f9-d4f8a7b9c09e,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,"schtasks  /query /tn ""KickoffAutoLoginRandom""",FIREFOX
+96519c26-de9c-421d-a14e-4b011e152040,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+9a54e541-88ac-46e7-9608-d1adf0ad23ee,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,"""//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe"" -marionette -profile C:/Users/zleazer/AppData/Local/Temp/rust_mozprofile.pU4Bd9BRnPiX",FIREFOX
+9a8c7511-36e9-485d-ae0b-fc7d109fb2d4,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,"C:/Windows/SYSTEM32/cmd.exe /c ""C:/ncr/DeleteArchiveSecurity.bat""",FIREFOX
+9d1e486f-b3bc-44d1-9771-b04731454ba0,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+9f3a907a-be70-4474-8b6e-6dbb09cdd9a2,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+a03d0144-b274-4e2c-a65f-9d96433a4e2e,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+a09419ef-5384-448f-ad92-48c3e2ad683c,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+a298c2db-55e2-4c5a-89e2-f993e21a0efd,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+a54f1f7a-7137-4ba0-88c8-fac189291ae8,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,"""//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe"" -marionette -profile C:/Users/zleazer/AppData/Local/Temp/rust_mozprofile.Qx8J0SiUoCs5",FIREFOX
+a5889dbd-b7f1-4363-8f89-450f975b6d4f,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,"C:/Windows/system32/cmd.exe /c ""cmd.exe /c netstat -n | findstr 142.20.61.187""",FIREFOX
+a5cb4219-8dd8-49ef-bbcb-1e164db3cc22,/Device/HarddiskVolume1/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+a65453c6-a2aa-4dc4-9769-377995f35955,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+a6b09fb1-ea79-43e6-b941-99d62594a373,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+a7d52932-5111-49a7-9e61-ecaf539d9ca6,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+a8f77673-c3f5-46c5-9513-b24436b65572,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+a9e5bc6b-c416-4545-aa8f-49c4daa1ab66,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+aac6cd48-4a3a-4643-816f-c56e9c7e81d0,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,C:/Windows/SysNative/qwinsta.exe  zleazer /server 142.20.61.188,FIREFOX
+ab062d03-f292-4e03-a6b5-20998e1a5d66,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+acd256af-9ca4-4d61-b703-a35157a3ca88,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+ade36e5e-1b6e-435e-a3eb-c031eb97a7ab,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+ae0c1866-f8f4-4828-ad1f-9fa1fecd1f6e,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,"""//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe"" -marionette -profile C:/Users/zleazer/AppData/Local/Temp/rust_mozprofile.OGi1mUYPUuuy",FIREFOX
+ae66bcb7-c077-48b7-86b3-032f26fcff2a,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+b10f956f-4912-4032-967c-91ba51c0e788,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+b14d617f-1322-4fcd-a8b5-30421cdf56d3,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+b165df09-9678-4252-823b-525cc4da2a1e,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+b17d86dc-fba9-452d-b72b-5d96dc886f85,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,C:/Windows/servicing/TrustedInstaller.exe,FIREFOX
+b187055a-e760-40cd-a3c3-0e33ddf6c6c6,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,tasklist,FIREFOX
+b23f4062-3a6d-4612-8b90-65c54243412b,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+b25c1e86-d46c-4c1f-a8a2-fecc0a32d1e4,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+b2db958c-d314-42bd-ad5f-84e8142d2ea1,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+b4ac4709-8bde-488e-8c28-424da11f6536,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,"""//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe"" -marionette -profile C:/Users/zleazer/AppData/Local/Temp/rust_mozprofile.POPfPg82Ejbb",FIREFOX
+b76b350d-2790-4c15-9741-42c96cd6d689,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+b9775e04-0b8b-47b6-a952-33fa2a5952bb,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+bb8e7ba9-793a-45ad-b163-6144e07fe2df,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+bc159dfc-519f-4039-86e2-9b8ba82d9370,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+c1700ca6-19a6-4b62-8f28-a8dfeee65b47,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,"C:/Windows/system32/cmd.exe /c ""tasklist""",FIREFOX
+c266f23f-ced9-4b05-8adf-f7cfd61b0e95,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+c301aeb3-62aa-44a3-b555-94e75e5a7b71,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+c350911c-30fa-4d9a-8772-08380c65f4a5,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+c3d362e9-6812-4586-b6cd-c1e443833f97,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+c7d73aee-9880-48ec-9fda-972bc967f7fb,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+c7efa1b7-530d-4cab-9145-e4f23a20c602,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+ccc69a9b-5f23-46ef-93ed-06524fd8440e,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+ce9a9c51-422a-4c10-95d8-049fe63b790f,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+cee41430-7550-464f-bb4f-03bd4c3b3143,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+cf38aecf-001a-413f-b06f-c73e58898f35,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+d1311515-4ec3-4cac-b0cd-11a4198dfedc,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+d15efbed-762e-475e-82e2-4e39b8f91f97,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+d19ffad4-aa13-4562-901a-aaa8a083303e,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,"""//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe"" -marionette -profile C:/Users/zleazer/AppData/Local/Temp/rust_mozprofile.ferbCg6tJwXu",FIREFOX
+d1b42f81-90db-40a2-830d-a31ba5585324,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,netstat  -n ,FIREFOX
+d24bc1ac-cac1-4830-a5a4-22f7a86ed1de,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+d2ecb8f7-1ab8-4510-a328-40ae7564dc41,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+d63427f8-4c06-4a96-8591-1e3ba281100e,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+d6571d92-93bb-4880-8082-42fe57965ea3,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+d72be106-14a0-48a3-aeb9-88f44cf9ea5b,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,/??/C:/Windows/system32/conhost.exe 0xffffffff -ForceV1,FIREFOX
+d7b72271-f27f-4202-a0b3-a6e8c0e28794,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,/??/C:/Windows/system32/conhost.exe 0xffffffff -ForceV1,FIREFOX
+d81e8bff-bd70-40ef-b414-a1cdd6ddb231,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+da161594-85e4-4fc4-98c7-cea23e0adf65,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+dc11c025-19d3-4c38-8c74-6e6fd2abe167,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+de62d3ac-6309-40a6-9a85-bef301e5901b,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+de92c1e2-feb8-4031-8142-476a1c8933fd,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+dedf1daa-899d-4ac9-82cc-3edbe5bf3d5d,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,"""//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe"" -marionette -profile C:/Users/zleazer/AppData/Local/Temp/rust_mozprofile.nmgCiWcEuFXo",FIREFOX
+df9f30b8-37f7-4a4c-971d-543d46cd94bc,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,C:/Windows/System32/wsqmcons.exe,FIREFOX
+e091b59c-57de-4b11-bf91-f85cbf868229,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+e2ac9b8f-f546-4298-b04c-850da711f484,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,"""//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe"" -marionette -profile C:/Users/zleazer/AppData/Local/Temp/rust_mozprofile.XAizEaKEbCfA",FIREFOX
+e44b4923-08ff-4c27-8fc9-c3d47811a7cc,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+e4638528-e265-49ce-b559-c4c7e30f9c28,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+e72da32d-f587-44d1-9d29-8617734a2bf1,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+e7c5ffc0-95cc-4fd9-a297-b593400e1cd2,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+e7ccf105-98ac-4746-8494-683a65ee79c7,/Device/HarddiskVolume1/Program Files (x86)/Mozilla Firefox/firefox.exe,C:/Windows/SysNative/qwinsta.exe  zleazer /server 142.20.61.187,FIREFOX
+e84e8917-51d8-494b-9b1a-bae7dfea577d,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+e8c96572-ffa0-4726-85bd-25dfdddabb12,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,netstat  -n ,FIREFOX
+e90e463f-621d-4ea1-932b-a9b505c13318,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+ec0a0e29-f9ad-45fd-bad9-3739d889193a,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+eca5ee0a-4929-4e6f-a419-2c41b8aecfce,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+ecaabdab-8812-4bd9-a29e-6c7d573e6f16,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+f0156767-b72e-4e31-900c-b362b85b0834,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+f10c5f83-e174-435b-a70a-541a7a64f934,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+f1ce557d-e479-4ae2-af9c-e56e0024e383,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+f4f63305-3dc4-47f0-9ced-a4c1975245af,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+f58068d1-cb58-4584-8c73-e7df3cc5feb1,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+f5fbbbe9-2818-4aa5-891c-6f0980e0c4a4,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+f7174551-3a80-4732-9237-be148d804959,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+f8709ffa-8a73-4b82-88db-b6001ea87ecd,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+fb7d137f-ccf2-41a3-925d-e3c562bce93e,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,"""//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe"" -marionette -profile C:/Users/zleazer/AppData/Local/Temp/rust_mozprofile.HcjQfamiSawO",FIREFOX
+fd5b8db3-89a6-42ff-a745-c89602e98d99,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+feca2d18-1410-4d2d-b499-00e735a8c868,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+ff014d85-6172-4d60-ab05-e8bd09e89ea0,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+ff092061-a2ce-4b00-8dc5-bfbef1485f67,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,"C:/Windows/system32/cmd.exe /c ""cmd.exe /c netstat -n | findstr 142.20.61.195""",FIREFOX
+fff4665a-cbfc-433c-ae7d-32a8e17acc2e,//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe,,FIREFOX
+0168e656-fe53-4f8b-a02e-172a9978e2b1,geckodriver.exe,ping -w 2000 -n 2 127.0.0.1,GECKODRIVER
+02472f89-e7e2-4062-9ef3-dfe19ff96ad4,geckodriver.exe,geckodriver --port 58515,GECKODRIVER
+02c0a624-a568-4442-a169-7054fd00452c,geckodriver.exe,,GECKODRIVER
+0300e8a1-58bd-4caf-98ed-cd4008c55a5a,geckodriver.exe,,GECKODRIVER
+042eb231-5a54-46d5-8ee6-0a7be03ff7a4,geckodriver.exe,geckodriver --port 59390,GECKODRIVER
+04f0d94e-2718-4026-b23c-bfdd5f46cbd7,geckodriver.exe,,GECKODRIVER
+08996b51-429c-4d28-918f-0c19c4cc2f24,geckodriver.exe,,GECKODRIVER
+08d98e64-c533-46c8-80bb-b7645c00c36a,geckodriver.exe,,GECKODRIVER
+095997e1-5397-45b7-a187-be7eb84403cf,geckodriver.exe,C:/Windows/system32/sppsvc.exe,GECKODRIVER
+0995dcc2-c3f9-49f0-831c-605f59753248,geckodriver.exe,geckodriver --port 52656,GECKODRIVER
+0a1adbca-2859-4fa5-97df-0b7ffa7398ec,geckodriver.exe,,GECKODRIVER
+0ad1a203-98e1-49ca-acaf-0b04700ecc67,geckodriver.exe,geckodriver --port 57197,GECKODRIVER
+0afed453-9ae5-4cb9-9b85-81125e38dd53,geckodriver.exe,,GECKODRIVER
+102afcdb-74ed-4ee3-abeb-690579f0d068,geckodriver.exe,,GECKODRIVER
+12388c8e-ca9b-4776-bb5c-75cc01b5c56d,geckodriver.exe,,GECKODRIVER
+126667bb-ecd9-4520-a2cc-446b11b7a6dc,geckodriver.exe,,GECKODRIVER
+1363c74e-320e-4cf9-ad36-6f4506b9d6c1,geckodriver.exe,,GECKODRIVER
+1369e20f-4409-4c0f-a65f-46015e2e1add,geckodriver.exe,,GECKODRIVER
+148f84c5-c7af-4cb2-a017-abd68c7c31a3,geckodriver.exe,,GECKODRIVER
+14ef2fbe-1476-436e-9754-bf51d7e8868a,geckodriver.exe,,GECKODRIVER
+152dcffe-4c19-4359-a3d5-b23938d12b1f,geckodriver.exe,,GECKODRIVER
+1917ddfa-2205-419e-a5fb-6850308b9e29,geckodriver.exe,,GECKODRIVER
+194f6a86-70d0-483e-803e-1f17677df726,geckodriver.exe,,GECKODRIVER
+1bd0f256-34f0-4151-913f-81b82654b840,geckodriver.exe,geckodriver --port 52112,GECKODRIVER
+1c72c538-2d88-41a0-b146-76e74a20fdc2,geckodriver.exe,,GECKODRIVER
+1e5dc5bd-9031-42a6-b0cb-b8f769bb4bdb,geckodriver.exe,taskkill  /F /IM firefox.exe,GECKODRIVER
+20405654-5161-4c92-bdd6-512cd68aed9b,geckodriver.exe,,GECKODRIVER
+2090e628-9b74-4282-92fe-d7bd8d272861,geckodriver.exe,,GECKODRIVER
+21a141cc-e282-4f17-9191-67af6c85048e,geckodriver.exe,,GECKODRIVER
+22248c6f-ece9-4c86-a701-3cab82488109,geckodriver.exe,,GECKODRIVER
+231af6b6-8420-4761-8e83-85c06e8ab5e7,geckodriver.exe,,GECKODRIVER
+264814bd-f44d-465b-a6fe-a62b24bdec07,geckodriver.exe,,GECKODRIVER
+28858e0a-8a9f-4b06-8829-8a05b1913829,geckodriver.exe,,GECKODRIVER
+28a722e9-7289-492d-a3a5-accce3a55371,geckodriver.exe,,GECKODRIVER
+29074d61-3872-4f07-a7ac-547df6f1ed9f,geckodriver.exe,,GECKODRIVER
+29c4d797-7896-4fcc-8dbc-582a04c84cce,geckodriver.exe,geckodriver --port 56563,GECKODRIVER
+2a6ff52e-259b-4a63-95c7-c1a42414a812,geckodriver.exe,,GECKODRIVER
+2b6d46a2-1359-459e-9cf8-46ecaaab6ec7,geckodriver.exe,,GECKODRIVER
+2ccbda8f-9f47-4f97-bb65-56ff6d0c1066,geckodriver.exe,,GECKODRIVER
+2de006dd-f72f-4ad7-bd0d-8529fdf29878,geckodriver.exe,,GECKODRIVER
+2e65b971-b6ce-4955-8476-6379489f005e,geckodriver.exe,,GECKODRIVER
+3006fbf3-25b4-44e3-8735-c3328c5aa860,geckodriver.exe,,GECKODRIVER
+34f43062-df67-45d8-a078-f89b1d30412b,geckodriver.exe,geckodriver --port 53290,GECKODRIVER
+376d2ac3-a3ee-44a0-af04-c4adabead96f,geckodriver.exe,,GECKODRIVER
+37d57526-0f01-41be-bff2-33cd8d96f19f,geckodriver.exe,geckodriver --port 61399,GECKODRIVER
+383f8c9b-c82c-446e-8076-ab708cbc9e22,geckodriver.exe,,GECKODRIVER
+3986ceb8-b02e-4a90-9993-5cf9a01c0e59,geckodriver.exe,,GECKODRIVER
+39a2bfc5-a519-4c0a-b9ef-09a56d694874,geckodriver.exe,,GECKODRIVER
+39bea9cc-e982-46c3-9b2d-252270502296,geckodriver.exe,geckodriver --port 65473,GECKODRIVER
+3a603059-ad06-44f4-a066-2de0e2bf6919,geckodriver.exe,"C:/Windows/system32/cmd.exe /c ""cmd.exe /c cmdkey.exe /generic:142.20.61.187 /user:systemia.com/zleazer /pass:Targeteer. >NUL""",GECKODRIVER
+3bd13be7-0b43-46c0-be1a-7eb93f85f137,geckodriver.exe,,GECKODRIVER
+3bd31460-abf1-45a0-9e44-b83c5ae23de1,geckodriver.exe,,GECKODRIVER
+3f98ce15-ae6c-4efa-9f61-04230e6e5666,geckodriver.exe,,GECKODRIVER
+409b9bbe-d71f-4c85-8f4d-94b1c941c62f,geckodriver.exe,,GECKODRIVER
+44a05d41-3731-4f9e-9f98-e95a15476188,geckodriver.exe,"C:/Windows/system32/cmd.exe /c ""taskkill /F /IM firefox.exe""",GECKODRIVER
+49064b4d-cf8d-46dd-8782-90b8ccf81a09,geckodriver.exe,geckodriver --port 62982,GECKODRIVER
+4a2a61ed-42b6-4267-86c2-e593a3afeb8a,geckodriver.exe,,GECKODRIVER
+4ab594b9-b444-4a56-a082-f0137444611f,geckodriver.exe,,GECKODRIVER
+4c92aee6-613e-4587-b6ed-358b50377b70,geckodriver.exe,,GECKODRIVER
+4ce8c82a-7101-4a13-9353-9284b0c9ae89,geckodriver.exe,,GECKODRIVER
+4d419436-f254-4e28-bd09-6c10ddfc4fcc,geckodriver.exe,geckodriver --port 62560,GECKODRIVER
+4d86bdb3-b7b6-4ff8-b9f1-5563568d0729,geckodriver.exe,,GECKODRIVER
+4dada72c-06e3-48ab-bd22-e229f50ad151,geckodriver.exe,,GECKODRIVER
+508b704d-a311-4f79-a32f-476022d526ec,geckodriver.exe,,GECKODRIVER
+524c1fd4-4266-48d7-b4e6-21258353d3ee,geckodriver.exe,,GECKODRIVER
+53912b38-b571-4dd3-8359-1fd458b6f0b6,geckodriver.exe,,GECKODRIVER
+53ae8940-9c2f-4acf-90c2-9fc395379162,geckodriver.exe,,GECKODRIVER
+55ad0871-9183-477d-af06-820544bd93c0,geckodriver.exe,,GECKODRIVER
+55f3c0dc-d2a3-4d7f-bcca-ca85efc4abf6,geckodriver.exe,,GECKODRIVER
+5859d7cc-a0d8-4647-9336-5fc42b73a072,geckodriver.exe,,GECKODRIVER
+58b66fad-041d-43be-b66e-04a521bd5267,geckodriver.exe,,GECKODRIVER
+5a1fb264-0895-44cd-bc0b-eda52df0933f,geckodriver.exe,,GECKODRIVER
+5b743650-eac6-499b-a2a3-75f3660cb62b,geckodriver.exe,,GECKODRIVER
+5c1739a6-86b7-4811-8fd7-8c453ae05cdc,geckodriver.exe,"C:/Windows/system32/cmd.exe /c ""C:/Windows/SysNative/qwinsta.exe zleazer /server 142.20.61.195""",GECKODRIVER
+5cdf590f-14d0-41ea-a3ed-d1c8f77baa70,geckodriver.exe,ping -w 2000 -n 2 127.0.0.1,GECKODRIVER
+5d4f28c9-edcd-486d-9958-665ea46609b8,geckodriver.exe,geckodriver --port 60890,GECKODRIVER
+60ffeba6-d598-4434-846b-301c105d6e78,geckodriver.exe,geckodriver --port 64734,GECKODRIVER
+635850fb-8176-4eac-8fe2-398e8a173554,geckodriver.exe,,GECKODRIVER
+681bfd63-a79f-4c85-a372-0bfe45a49faf,geckodriver.exe,geckodriver --port 57738,GECKODRIVER
+68809a63-51ed-411d-9532-754bfd9d7644,geckodriver.exe,geckodriver --port 56143,GECKODRIVER
+68c600e0-ef5c-473b-8e56-0c9293062629,geckodriver.exe,,GECKODRIVER
+68f2ee1a-ab37-479f-8c77-db74330a5ffc,geckodriver.exe,,GECKODRIVER
+697cd774-91b0-460c-bb53-f00da88caa8f,geckodriver.exe,,GECKODRIVER
+6e8acafa-b35d-40d3-b6c3-465dbf4251c3,geckodriver.exe,,GECKODRIVER
+6eea05b3-acaa-4366-ae8c-6e567f05ca86,geckodriver.exe,,GECKODRIVER
+72b68e3c-666f-45c1-b39a-d8b0d47e6ee0,geckodriver.exe,"C:/Windows/SYSTEM32/cmd.exe /c ""C:/ncr/DeleteArchiveSecurity.bat""",GECKODRIVER
+730e8d86-9edd-4f82-9c63-a6d9aa4c3c0c,geckodriver.exe,,GECKODRIVER
+7425cacf-ac68-44a9-8924-4025fc2756ee,geckodriver.exe,,GECKODRIVER
+7698ce6e-c24b-4134-812d-d0a500112ac2,geckodriver.exe,,GECKODRIVER
+76efc153-293f-4edd-9979-cd85c5fe6a1b,geckodriver.exe,,GECKODRIVER
+78b13415-3c61-4168-80e3-c15a3b42ba5d,geckodriver.exe,,GECKODRIVER
+7bbb79ab-e626-4ccb-9b17-7c07a46b4749,geckodriver.exe,,GECKODRIVER
+7c8797e0-506d-4719-800c-f02837aa1c2d,geckodriver.exe,,GECKODRIVER
+7cc630ea-4713-462d-abd9-2a2f24a2eddf,geckodriver.exe,geckodriver --port 63367,GECKODRIVER
+7d82ff96-a1b7-4dde-b0cd-663307c366cd,geckodriver.exe,ping -w 2000 -n 2 127.0.0.1,GECKODRIVER
+804886b3-c379-4a2d-8b2f-bc580935b595,geckodriver.exe,/??/C:/Windows/system32/conhost.exe 0xffffffff -ForceV1,GECKODRIVER
+8116775f-683e-4937-bf13-5f414c8f7091,geckodriver.exe,geckodriver --port 63912,GECKODRIVER
+81e4b259-8cc0-457f-a831-7a313ac43697,geckodriver.exe,,GECKODRIVER
+83902f6d-46fb-4e8b-9e66-80771636ad55,geckodriver.exe,,GECKODRIVER
+8429bca9-34f8-4fd9-b74a-3cf0914ea848,geckodriver.exe,,GECKODRIVER
+84b205a4-e752-459b-b184-c10b24b033b4,geckodriver.exe,,GECKODRIVER
+86264323-71ee-4184-88b2-98d4dff615b5,geckodriver.exe,,GECKODRIVER
+862e7cbb-824d-47ef-94c5-d52f7e467fbb,geckodriver.exe,geckodriver --port 56813,GECKODRIVER
+86d61da9-21f7-4161-93d0-a5add5842284,geckodriver.exe,,GECKODRIVER
+8a824e51-d626-452a-84a4-86fb220a0e8f,geckodriver.exe,,GECKODRIVER
+8bb581f7-6d02-4977-8b06-8fad06c21a0a,geckodriver.exe,,GECKODRIVER
+8d3406af-be23-415f-84e9-d50711dede61,geckodriver.exe,,GECKODRIVER
+90063245-44dc-442b-936a-7d348aca8191,geckodriver.exe,geckodriver --port 49829,GECKODRIVER
+918eb95c-2dd3-49ad-8db1-a18ede7dde82,geckodriver.exe,,GECKODRIVER
+9343cf42-45c0-45f4-a3ef-949ce32161fc,geckodriver.exe,,GECKODRIVER
+94807f00-921b-4c1d-9fe0-76c9286ac415,geckodriver.exe,geckodriver --port 58966,GECKODRIVER
+94fae66e-4b84-456a-b094-ffa4e1a2de75,geckodriver.exe,,GECKODRIVER
+955976a7-5ee1-4226-980f-f865a2bfa07d,geckodriver.exe,"C:/Windows/system32/cmd.exe /c ""schtasks /query /tn ""KickoffAutoLoginRandom""""",GECKODRIVER
+958cb954-0c03-45db-90de-a8e52899a199,geckodriver.exe,,GECKODRIVER
+97d04f69-7c5a-4317-9311-b4d506860b74,geckodriver.exe,,GECKODRIVER
+98b3a553-038e-4882-a354-f613073872c5,geckodriver.exe,,GECKODRIVER
+98bba1d4-30ec-4228-9706-3a2d98269a9f,geckodriver.exe,,GECKODRIVER
+9a90c5b6-95a0-427a-bb1d-78f291ac7ad1,geckodriver.exe,,GECKODRIVER
+9bb6c1ba-fcaf-43b5-8c98-4ac1787ec86f,geckodriver.exe,,GECKODRIVER
+9d0f842a-948f-481f-a8cb-e6701a16851b,geckodriver.exe,,GECKODRIVER
+9e4be913-b308-4598-8015-6f2d145fe74b,geckodriver.exe,geckodriver --port 55057,GECKODRIVER
+9ef3ada0-a20e-4f4f-adb4-baedf72ee4a4,geckodriver.exe,,GECKODRIVER
+a5cd1ab1-60ad-4dc1-bf13-19cda108c41e,geckodriver.exe,geckodriver --port 61524,GECKODRIVER
+a6ec2ade-0e4c-4fb2-b417-7ac0dcf164a5,geckodriver.exe,,GECKODRIVER
+a9ea0551-102d-49b9-866f-e90f01bf0e9c,geckodriver.exe,C:/Windows/servicing/TrustedInstaller.exe,GECKODRIVER
+aa59d028-4484-4e75-8435-0005ff52b84b,geckodriver.exe,,GECKODRIVER
+abbc5d07-15f6-4697-aae8-c4e4cef0fcc7,geckodriver.exe,"C:/Windows/system32/cmd.exe /c ""cmd.exe /c netstat -n | findstr 142.20.61.187""",GECKODRIVER
+ade13cd6-a7c5-4c1b-a5b8-c02e69998e6a,geckodriver.exe,,GECKODRIVER
+ae24a7c0-b432-4e6b-ae0f-1f97728219bc,geckodriver.exe,,GECKODRIVER
+af842291-997b-4b24-8f23-1aa9aebc3c62,geckodriver.exe,geckodriver --port 57007,GECKODRIVER
+b0d73bac-8eee-4ed6-96cc-e8333bbca943,geckodriver.exe,geckodriver --port 62403,GECKODRIVER
+b36b51f5-7f78-43ea-8768-e63d811f0b04,geckodriver.exe,,GECKODRIVER
+b3dba50f-b0aa-4ed0-a0b7-8988e0afa9aa,geckodriver.exe,,GECKODRIVER
+b5645607-bb71-4c35-a667-4c7b2a36f3f2,geckodriver.exe,,GECKODRIVER
+b572f24b-825d-4998-9546-59a4e5aad7da,geckodriver.exe,,GECKODRIVER
+b5e27376-8551-47ed-92a8-4b2f30f878ff,geckodriver.exe,,GECKODRIVER
+b83ee6cb-694a-41ce-9ec7-a53c734947e2,geckodriver.exe,netstat  -n ,GECKODRIVER
+b872cd40-cfc4-49bb-a662-aa13b752619a,geckodriver.exe,geckodriver --port 64759,GECKODRIVER
+b95b333f-860b-4b81-a912-6622705eb1a5,geckodriver.exe,"C:/Windows/system32/cmd.exe /c ""cmd.exe /c netstat -n | findstr 142.20.61.187""",GECKODRIVER
+b9717432-4156-4738-8af6-8bb58f1dfbd0,geckodriver.exe,,GECKODRIVER
+b9804ec8-8c7a-4a3b-bac6-3b8b2ed0d21b,geckodriver.exe,geckodriver --port 61863,GECKODRIVER
+b9af41be-b078-4ce8-94a1-c8e27862fab7,geckodriver.exe,geckodriver --port 52763,GECKODRIVER
+bc258932-7e30-44ef-a3ce-43737c401517,geckodriver.exe,,GECKODRIVER
+bc8b326a-475e-4bec-bf91-bc224293f3c9,geckodriver.exe,geckodriver --port 49800,GECKODRIVER
+bccf186f-37bb-493a-a6b8-8934b3545441,geckodriver.exe,ping -w 2000 -n 2 127.0.0.1,GECKODRIVER
+bdd3a57d-41cd-4ee2-b514-f765dad12b83,geckodriver.exe,,GECKODRIVER
+c118bc4d-4981-4874-b1ca-062f5e423753,geckodriver.exe,"C:/Windows/SYSTEM32/cmd.exe /c ""C:/ncr/DeleteArchiveSecurity.bat""",GECKODRIVER
+c131664c-1f0b-4c84-907d-239b9be6ca80,geckodriver.exe,,GECKODRIVER
+c2b414ab-59da-4234-bcb6-b3fd84e20928,geckodriver.exe,,GECKODRIVER
+c2fb7819-4e73-4f31-924a-4fbe80203a1b,geckodriver.exe,,GECKODRIVER
+c45bdd62-0945-4bc0-a3bd-99589f3b975f,geckodriver.exe,,GECKODRIVER
+c45e51ea-b9e9-4a7a-bd47-22704ad9bccb,geckodriver.exe,,GECKODRIVER
+c489330f-d007-453f-aa90-c461108385f4,geckodriver.exe,,GECKODRIVER
+c673d64e-b307-4176-99ec-aa2e68d0dd53,geckodriver.exe,geckodriver --port 50526,GECKODRIVER
+ca6a50de-1615-49a3-ae66-17193ece4aa7,geckodriver.exe,,GECKODRIVER
+cadeb539-0486-4ffb-987f-f8b44a1ff6fe,geckodriver.exe,,GECKODRIVER
+cf712717-f8b0-4315-a5f5-5266b1e4d2bd,geckodriver.exe,cmd.exe  /c cmdkey.exe /generic:142.20.61.188 /user:systemia.com/zleazer /pass:Targeteer. ,GECKODRIVER
+d3bc3f56-293d-4d07-ac23-c3525e29bf36,geckodriver.exe,,GECKODRIVER
+d4c29c46-e6c1-444a-9d85-8d1d1b684f9f,geckodriver.exe,/??/C:/Windows/system32/conhost.exe 0xffffffff -ForceV1,GECKODRIVER
+d59058f8-6ca0-4d77-b6c8-1dbae066ea28,geckodriver.exe,,GECKODRIVER
+d9196d4d-4727-45b5-b2fd-74fc79d71eee,geckodriver.exe,,GECKODRIVER
+dab14d87-1e52-42b3-9a64-afeb078e6f19,geckodriver.exe,,GECKODRIVER
+dab6eab9-440a-4021-bf2f-a158627a3489,geckodriver.exe,geckodriver --port 60440,GECKODRIVER
+daf42c37-e34a-44cc-b7e6-1c5c676c5efa,geckodriver.exe,,GECKODRIVER
+dba49fb5-c952-4a76-880f-642572ce284f,geckodriver.exe,,GECKODRIVER
+dd2ddaf2-3a76-43ac-96c2-cc9ef0d3b5d3,geckodriver.exe,taskkill  /F /IM firefox.exe,GECKODRIVER
+ddc2daff-30f4-431b-8b29-e6a1b49fca81,geckodriver.exe,,GECKODRIVER
+ded937dc-c021-4f13-b667-f3e8b7d602d9,geckodriver.exe,,GECKODRIVER
+e008bd90-912e-4b5f-b106-570d977fdc58,geckodriver.exe,"""//?/C:/Program Files (x86)/Mozilla Firefox/firefox.exe"" -marionette -profile C:/Users/zleazer/AppData/Local/Temp/rust_mozprofile.0xFluX8sYpef",GECKODRIVER
+e2344c4d-21bb-457b-91f1-2443a2c8fb8c,geckodriver.exe,,GECKODRIVER
+e2fd7fe9-96d5-42cf-813f-111460772044,geckodriver.exe,geckodriver --port 64799,GECKODRIVER
+e4bdd030-f91a-409c-bfa0-4ff359a5c7ef,geckodriver.exe,,GECKODRIVER
+e8a275f9-388f-40b4-b0fd-2784898801c3,geckodriver.exe,,GECKODRIVER
+ea7ff0e3-8ced-45db-a2be-3c3ba7245b90,geckodriver.exe,,GECKODRIVER
+ebdbfb81-e8b9-470a-89a7-efd6c7971dae,geckodriver.exe,,GECKODRIVER
+ece0d7f5-c26a-41a2-8ff6-e68e77c0adda,geckodriver.exe,,GECKODRIVER
+ef64297c-6ac0-4110-b25f-00edb4cc4093,geckodriver.exe,,GECKODRIVER
+f0c1eb8e-1496-4862-b0a1-cd7ce9572a39,geckodriver.exe,,GECKODRIVER
+f1216b97-6515-4149-8a42-a25534d9084f,geckodriver.exe,,GECKODRIVER
+f2b5d1cf-7079-420c-85a5-a6638615bb94,geckodriver.exe,,GECKODRIVER
+f32870fa-618c-4d95-9e95-0b591de71b0a,geckodriver.exe,,GECKODRIVER
+f3fc98cd-1445-4111-bc92-740e85596f94,geckodriver.exe,geckodriver --port 50821,GECKODRIVER
+f452b809-d291-4fa4-b331-21a62a483011,geckodriver.exe,,GECKODRIVER
+f497d1c0-e209-46b8-8d97-41e4d94eb774,geckodriver.exe,,GECKODRIVER
+f5169737-2854-44e7-92dd-a7fef1499692,geckodriver.exe,ping -w 2000 -n 2 127.0.0.1,GECKODRIVER
+faba674f-5023-4a93-bd25-50d317d8a288,geckodriver.exe,,GECKODRIVER
+fcaac07a-c5a2-46d6-95ba-78e46705c1b3,geckodriver.exe,,GECKODRIVER
+feef9e55-e7ac-488e-841f-677c2c15ce49,geckodriver.exe,geckodriver --port 50745,GECKODRIVER
+ff0caea5-01a3-4922-a70e-df48c47e32a4,geckodriver.exe,geckodriver --port 61809,GECKODRIVER
+02181b4b-2466-4e8a-a455-033a1af8528c,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ExcludeSrvRecord /d 1 /f /reg:64,OUTLOOK_REGISTRY
+0223333d-1061-4bf7-9c4c-95852c8508e7,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook /t REG_DWORD /v DisableAntiSpam /d 1 /f /reg:64,OUTLOOK_REGISTRY
+025d47d7-12b7-4638-90b0-6d76926d6293,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/RSS /t REG_DWORD /v Disable /d 1 /f /reg:64,OUTLOOK_REGISTRY
+02cbbe71-4d1e-4b58-8259-6381645a2571,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Security /t REG_DWORD /v PromptOOMSend /d 2 /f /reg:64,OUTLOOK_REGISTRY
+0336dbcd-3675-4b25-9bd4-1dc0bd06ec29,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook /t REG_DWORD /v DisableAntiSpam /d 1 /f /reg:64,OUTLOOK_REGISTRY
+03a7db79-445c-44dd-b2a8-09ded71e9e3c,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/RSS /t REG_DWORD /v Disable /d 1 /f /reg:64,OUTLOOK_REGISTRY
+04a6ab45-a81e-4d3d-8406-1b4494d795b1,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/Mail /t REG_DWORD /v DisableAntiSpam /d 1 /f /reg:64,OUTLOOK_REGISTRY
+067251be-dda4-4072-a7f1-02fd13fae8f1,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ExcludeSrvRecord /d 1 /f /reg:64,OUTLOOK_REGISTRY
+07bad38e-1449-41f6-91ba-623c141085b4,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Security /t REG_DWORD /v PromptOOMSend /d 2 /f /reg:64,OUTLOOK_REGISTRY
+09af2d70-e467-46c1-83b3-3ba142b72d98,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ExcludeHttpsAutoDiscoverDomain /d 1 /f /reg:64,OUTLOOK_REGISTRY
+0a714747-f9bc-4c8d-a9e9-87d1a2e24f2f,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ZeroConfigExchange /d 1 /f /reg:64,OUTLOOK_REGISTRY
+0afff84c-c752-45ac-a2a7-bb19c0712a62,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/RSS /t REG_DWORD /v SyncToSysCFL /d 0 /f /reg:64,OUTLOOK_REGISTRY
+0cf3e269-a56d-4c57-a7ba-1935a7a7ff34,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ExcludeHttpsAutoDiscoverDomain /d 1 /f /reg:64,OUTLOOK_REGISTRY
+0d3ceeb5-f38c-447b-afcd-df28595c8719,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/RSS /t REG_DWORD /v SyncToSysCFL /d 0 /f /reg:64,OUTLOOK_REGISTRY
+1098eff1-030b-4ff5-bf3a-d4a1ccef10b5,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/RSS /t REG_DWORD /v SyncToSysCFL /d 0 /f /reg:64,OUTLOOK_REGISTRY
+10a89aa8-e2bf-45c7-8778-16a912c03f49,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Security /t REG_DWORD /v PromptOOMSend /d 2 /f /reg:64,OUTLOOK_REGISTRY
+13b3d05c-91a6-4ad6-acee-5d73412f2af3,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook /t REG_DWORD /v DisableAntiSpam /d 1 /f /reg:64,OUTLOOK_REGISTRY
+145b5d4f-d6c1-4ed7-9dc1-a7246046ae6d,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/RSS /t REG_DWORD /v Disable /d 1 /f /reg:64,OUTLOOK_REGISTRY
+15af92a9-32e2-4845-be50-98fc55a36d1d,reg.exe,"reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/General /t REG_SZ /v PONT_STRING /d ""8,10,11,13,28,30,31,32,35,36,37,39,40,41,42,44,46,47,48,52,53,55,56,58,59,60,63,64,65,72,73,75,76,78,79,"" /f /reg:64",OUTLOOK_REGISTRY
+1654be09-df7a-426c-b1da-71c9fb280a3c,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ExcludeHttpsAutoDiscoverDomain /d 1 /f /reg:64,OUTLOOK_REGISTRY
+189e9688-69e5-44dd-bb10-b4a5a71de018,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Security /t REG_DWORD /v PromptOOMSend /d 2 /f /reg:64,OUTLOOK_REGISTRY
+1953416f-023c-40f4-8786-c755db55eb1c,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook /t REG_DWORD /v DisableAntiSpam /d 1 /f /reg:64,OUTLOOK_REGISTRY
+1dbd426e-b4a9-482e-a58c-1737f8fe79df,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook /t REG_DWORD /v DisableAntiSpam /d 1 /f /reg:64,OUTLOOK_REGISTRY
+1e2ca0ce-4379-49f5-bad7-5dcf56c02b24,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ExcludeSrvRecord /d 1 /f /reg:64,OUTLOOK_REGISTRY
+207d2e92-75dd-41f0-8120-ed7b24b1eed5,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ExcludeSrvRecord /d 1 /f /reg:64,OUTLOOK_REGISTRY
+233bf53e-bbad-48a5-b10a-0c13533ea1a0,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Preferences /t REG_DWORD /v DoAging /d 0 /f /reg:64,OUTLOOK_REGISTRY
+2486aabc-7894-4e55-b6c4-7208dfcca716,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook /t REG_DWORD /v DisableAntiSpam /d 1 /f /reg:64,OUTLOOK_REGISTRY
+289f9593-e180-4be6-91db-ae6978d26438,reg.exe,"reg  add ""HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Cached Mode"" /t REG_DWORD /v Enable /d 0 /f /reg:64",OUTLOOK_REGISTRY
+2a4b4e73-6983-435f-b3fd-154d7c0fc1b5,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ExcludeSrvRecord /d 1 /f /reg:64,OUTLOOK_REGISTRY
+2af704ea-3cb1-44a3-8ec2-ccfa9bc708a7,reg.exe,"reg  add ""HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Cached Mode"" /t REG_DWORD /v Enable /d 0 /f /reg:64",OUTLOOK_REGISTRY
+2c24cb9a-ae63-44d3-a41d-10c690f24a16,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ExcludeSrvRecord /d 1 /f /reg:64,OUTLOOK_REGISTRY
+2c31d6ca-586d-46d4-842b-7414e269c18e,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/RSS /t REG_DWORD /v Disable /d 1 /f /reg:64,OUTLOOK_REGISTRY
+2e044b05-c92c-4da1-9b82-27ab90b0e0ba,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Security /t REG_DWORD /v PromptOOMSend /d 2 /f /reg:64,OUTLOOK_REGISTRY
+2ec033d6-b639-42cd-bf68-fe369cf3da93,reg.exe,"reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/General /t REG_SZ /v PONT_STRING /d ""8,10,11,13,28,30,31,32,35,36,37,39,40,41,42,44,46,47,48,52,53,55,56,58,59,60,63,64,65,72,73,75,76,78,79,"" /f /reg:64",OUTLOOK_REGISTRY
+2fe88533-c4fe-49e3-a1bc-8bcca5915031,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Security /t REG_DWORD /v PromptOOMSend /d 2 /f /reg:64,OUTLOOK_REGISTRY
+3122ba12-e139-4689-a91f-0f3d54f54d33,reg.exe,"reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/General /t REG_SZ /v PONT_STRING /d ""8,10,11,13,28,30,31,32,35,36,37,39,40,41,42,44,46,47,48,52,53,55,56,58,59,60,63,64,65,72,73,75,76,78,79,"" /f /reg:64",OUTLOOK_REGISTRY
+32c7a4bd-5f43-4981-8c83-f825d3cbef70,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Security /t REG_DWORD /v AdminSecurityMode /d 3 /f /reg:64,OUTLOOK_REGISTRY
+34d14ad7-5723-4221-a175-fda0f8ed8524,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/RSS /t REG_DWORD /v SyncToSysCFL /d 0 /f /reg:64,OUTLOOK_REGISTRY
+352badfb-4171-4255-b798-494b290a9dd4,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Security /t REG_DWORD /v AdminSecurityMode /d 3 /f /reg:64,OUTLOOK_REGISTRY
+356c4a12-7424-4d8a-9728-1d6bdfd9d87c,reg.exe,"reg  add ""HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Cached Mode"" /t REG_DWORD /v Enable /d 0 /f /reg:64",OUTLOOK_REGISTRY
+390e6e1c-cf2c-46f5-b166-815003737e80,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ZeroConfigExchange /d 1 /f /reg:64,OUTLOOK_REGISTRY
+3aaa3a10-5a11-4627-a3f4-677e0bcdc6d2,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Security /t REG_DWORD /v AdminSecurityMode /d 3 /f /reg:64,OUTLOOK_REGISTRY
+3b3e3e2c-62f7-4f10-a150-9886f3e510d4,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Preferences /t REG_DWORD /v DoAging /d 0 /f /reg:64,OUTLOOK_REGISTRY
+3b57261b-ee09-48a6-a689-fddae5c04c80,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/RSS /t REG_DWORD /v Disable /d 1 /f /reg:64,OUTLOOK_REGISTRY
+3cba2448-0ac7-4a35-909b-311ab1226377,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Search /t REG_DWORD /v DisableDownloadSearchPrompt /d 1 /f /reg:64,OUTLOOK_REGISTRY
+3cda8f6e-dcf2-4975-9ccb-f58645855203,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ZeroConfigExchange /d 1 /f /reg:64,OUTLOOK_REGISTRY
+3d51f13d-e4d1-42da-b9a8-78da8e90d4af,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ZeroConfigExchange /d 1 /f /reg:64,OUTLOOK_REGISTRY
+3dda8c5c-cba8-4ed4-94ef-b70790ebde68,reg.exe,"reg  add ""HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Cached Mode"" /t REG_DWORD /v Enable /d 0 /f /reg:64",OUTLOOK_REGISTRY
+3ef6c298-e4f7-49be-98c6-a19143dd9424,reg.exe,"reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/General /t REG_SZ /v PONT_STRING /d ""8,10,11,13,28,30,31,32,35,36,37,39,40,41,42,44,46,47,48,52,53,55,56,58,59,60,63,64,65,72,73,75,76,78,79,"" /f /reg:64",OUTLOOK_REGISTRY
+406865c5-cefc-4fa5-ae45-f21bca5b203f,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ExcludeHttpsAutoDiscoverDomain /d 1 /f /reg:64,OUTLOOK_REGISTRY
+421926c9-b71c-4d86-b83b-6ff58721e6fc,reg.exe,"reg  add ""HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Cached Mode"" /t REG_DWORD /v Enable /d 0 /f /reg:64",OUTLOOK_REGISTRY
+431c8ba9-c741-4c39-8f4c-1b0061a2fcd3,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook /t REG_DWORD /v DisableAntiSpam /d 1 /f /reg:64,OUTLOOK_REGISTRY
+43edf1a7-71d9-4bba-aaab-102fb7142724,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/RSS /t REG_DWORD /v SyncToSysCFL /d 0 /f /reg:64,OUTLOOK_REGISTRY
+443fcf76-82c2-4764-8106-5154e70cda41,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ExcludeSrvRecord /d 1 /f /reg:64,OUTLOOK_REGISTRY
+4457d52a-a7a8-45ee-abc4-d807e2b63f50,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/RSS /t REG_DWORD /v Disable /d 1 /f /reg:64,OUTLOOK_REGISTRY
+445a4bbd-c700-4502-b23d-ab6967195694,reg.exe,"reg  add ""HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Cached Mode"" /t REG_DWORD /v Enable /d 0 /f /reg:64",OUTLOOK_REGISTRY
+4641d5cd-f032-4392-b515-6b9e90378bf4,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/RSS /t REG_DWORD /v Disable /d 1 /f /reg:64,OUTLOOK_REGISTRY
+4a54ca6d-d81d-44c3-8e7a-cf2d616b5fe2,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Preferences /t REG_DWORD /v DoAging /d 0 /f /reg:64,OUTLOOK_REGISTRY
+4ccd3124-7f2e-4ff6-93c0-04cec125dedf,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Security /t REG_DWORD /v PromptOOMSend /d 2 /f /reg:64,OUTLOOK_REGISTRY
+4d3fd644-d0a5-40ae-855b-75a83df97481,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Preferences /t REG_DWORD /v DoAging /d 0 /f /reg:64,OUTLOOK_REGISTRY
+4de889c5-6790-4d0e-927d-8ca922073247,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Preferences /t REG_DWORD /v DoAging /d 0 /f /reg:64,OUTLOOK_REGISTRY
+4df9f285-22aa-4c59-babf-6e183d358c69,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ExcludeHttpsAutoDiscoverDomain /d 1 /f /reg:64,OUTLOOK_REGISTRY
+4e00988d-831d-44fa-be44-d8e3b7758232,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Search /t REG_DWORD /v DisableDownloadSearchPrompt /d 1 /f /reg:64,OUTLOOK_REGISTRY
+4e2086af-4b9d-4d15-bd78-2183ada48235,reg.exe,"reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/General /t REG_SZ /v PONT_STRING /d ""8,10,11,13,28,30,31,32,35,36,37,39,40,41,42,44,46,47,48,52,53,55,56,58,59,60,63,64,65,72,73,75,76,78,79,"" /f /reg:64",OUTLOOK_REGISTRY
+4f714dbc-816a-4a24-9a9d-296d71128747,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/Mail /t REG_DWORD /v DisableAntiSpam /d 1 /f /reg:64,OUTLOOK_REGISTRY
+52d973a3-4af8-4811-be2e-3f365c5aa052,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ExcludeHttpsAutoDiscoverDomain /d 1 /f /reg:64,OUTLOOK_REGISTRY
+534f5113-8045-4775-85f6-1b0e421bc9cb,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ZeroConfigExchange /d 1 /f /reg:64,OUTLOOK_REGISTRY
+536a5476-5def-4705-88b1-41870044daaa,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Search /t REG_DWORD /v DisableDownloadSearchPrompt /d 1 /f /reg:64,OUTLOOK_REGISTRY
+54828b72-1215-413b-9caa-434d48d0169f,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/RSS /t REG_DWORD /v SyncToSysCFL /d 0 /f /reg:64,OUTLOOK_REGISTRY
+5485ce9c-e81e-43a1-962c-b1d9bc803527,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/RSS /t REG_DWORD /v SyncToSysCFL /d 0 /f /reg:64,OUTLOOK_REGISTRY
+558402d1-b8d6-40a3-b7aa-db49cbf14d0f,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/RSS /t REG_DWORD /v Disable /d 1 /f /reg:64,OUTLOOK_REGISTRY
+57688937-b587-4855-b60a-cea9178c7d01,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ExcludeSrvRecord /d 1 /f /reg:64,OUTLOOK_REGISTRY
+5943cda9-a835-4355-86bd-4da56484e941,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ExcludeSrvRecord /d 1 /f /reg:64,OUTLOOK_REGISTRY
+5a9ac90c-7a53-4f84-a319-23ea58f0d6ad,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook /t REG_DWORD /v DisableAntiSpam /d 1 /f /reg:64,OUTLOOK_REGISTRY
+5b0d816b-9df2-41f0-9dd0-4142dfec82d1,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Preferences /t REG_DWORD /v DoAging /d 0 /f /reg:64,OUTLOOK_REGISTRY
+5b69318e-3212-426f-b966-eaf6f6b32af8,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Security /t REG_DWORD /v PromptOOMSend /d 2 /f /reg:64,OUTLOOK_REGISTRY
+5e74acd3-ac1e-46a7-b579-8cd090c028cc,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/RSS /t REG_DWORD /v Disable /d 1 /f /reg:64,OUTLOOK_REGISTRY
+5e8f23f5-6c7b-4ddb-b3bc-9e05e12ad54b,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Security /t REG_DWORD /v PromptOOMSend /d 2 /f /reg:64,OUTLOOK_REGISTRY
+6115c568-eb67-4941-a348-cf60110d9ae1,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook /t REG_DWORD /v DisableAntiSpam /d 1 /f /reg:64,OUTLOOK_REGISTRY
+623593fe-f87d-40ef-acd5-e5b37ce5a2bb,reg.exe,"reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/General /t REG_SZ /v PONT_STRING /d ""8,10,11,13,28,30,31,32,35,36,37,39,40,41,42,44,46,47,48,52,53,55,56,58,59,60,63,64,65,72,73,75,76,78,79,"" /f /reg:64",OUTLOOK_REGISTRY
+6392d266-6fa2-40f7-bdc0-ea8ad8ceee53,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Security /t REG_DWORD /v AdminSecurityMode /d 3 /f /reg:64,OUTLOOK_REGISTRY
+670d07f5-247d-4bdf-a987-aa2ec3c0769f,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ZeroConfigExchange /d 1 /f /reg:64,OUTLOOK_REGISTRY
+69e54e49-e417-4f92-a750-b1fe877f3ecd,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Security /t REG_DWORD /v PromptOOMSend /d 2 /f /reg:64,OUTLOOK_REGISTRY
+6a021148-d52e-4005-964b-1f52805cc52c,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Search /t REG_DWORD /v DisableDownloadSearchPrompt /d 1 /f /reg:64,OUTLOOK_REGISTRY
+6a66e2ad-f711-408f-b25e-ee8a9ceed832,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ZeroConfigExchange /d 1 /f /reg:64,OUTLOOK_REGISTRY
+6d4cfff9-0baa-4cce-a5ce-1c1b7c731f26,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ExcludeHttpsAutoDiscoverDomain /d 1 /f /reg:64,OUTLOOK_REGISTRY
+704c4250-7c98-4d15-8474-ceca9a08f79f,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ExcludeHttpsAutoDiscoverDomain /d 1 /f /reg:64,OUTLOOK_REGISTRY
+7154a383-2c10-470d-9215-cbade174cb61,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook /t REG_DWORD /v DisableAntiSpam /d 1 /f /reg:64,OUTLOOK_REGISTRY
+71ad3708-1767-4688-9470-c5338fd5592b,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook /t REG_DWORD /v DisableAntiSpam /d 1 /f /reg:64,OUTLOOK_REGISTRY
+720ea11b-2b1d-463f-9bf4-9c4ab9133f97,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook /t REG_DWORD /v DisableAntiSpam /d 1 /f /reg:64,OUTLOOK_REGISTRY
+722fa5e1-9e5d-4e59-b55f-3d4ab4aab5b3,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/Mail /t REG_DWORD /v DisableAntiSpam /d 1 /f /reg:64,OUTLOOK_REGISTRY
+7380df31-7e75-4a66-8109-139a9e82c591,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ZeroConfigExchange /d 1 /f /reg:64,OUTLOOK_REGISTRY
+78970af9-7969-420b-b31c-416d47d17d6c,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Security /t REG_DWORD /v AdminSecurityMode /d 3 /f /reg:64,OUTLOOK_REGISTRY
+7993c4a7-a1ff-4066-bef6-b38a28e282eb,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ExcludeSrvRecord /d 1 /f /reg:64,OUTLOOK_REGISTRY
+7a253758-6598-4fd8-aadd-a40fa7b4c24e,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Security /t REG_DWORD /v AdminSecurityMode /d 3 /f /reg:64,OUTLOOK_REGISTRY
+7a51b0f1-f82b-4151-87de-cb4a2c8c3d99,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ExcludeSrvRecord /d 1 /f /reg:64,OUTLOOK_REGISTRY
+7f2f491e-a1d3-475f-873d-7d2fe5707044,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Security /t REG_DWORD /v PromptOOMSend /d 2 /f /reg:64,OUTLOOK_REGISTRY
+800dec73-14ea-45a6-89f6-b7c899e80940,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ExcludeSrvRecord /d 1 /f /reg:64,OUTLOOK_REGISTRY
+804b100f-0a61-4ba5-911b-d99819b719db,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Preferences /t REG_DWORD /v DoAging /d 0 /f /reg:64,OUTLOOK_REGISTRY
+82a21511-e494-460b-b2b6-99c6a14e2ead,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ExcludeHttpsAutoDiscoverDomain /d 1 /f /reg:64,OUTLOOK_REGISTRY
+840f1687-6c3e-4237-8d4e-5f75c518d8bc,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/RSS /t REG_DWORD /v Disable /d 1 /f /reg:64,OUTLOOK_REGISTRY
+844552de-d742-4da7-8fc3-f74a7bc862ba,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Security /t REG_DWORD /v PromptOOMSend /d 2 /f /reg:64,OUTLOOK_REGISTRY
+84520319-f667-4fde-bf2e-97fe1265c3f2,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Preferences /t REG_DWORD /v DoAging /d 0 /f /reg:64,OUTLOOK_REGISTRY
+85d439ba-6812-4743-b8cd-51c7e1a98f22,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Search /t REG_DWORD /v DisableDownloadSearchPrompt /d 1 /f /reg:64,OUTLOOK_REGISTRY
+862ce318-0e9a-4f27-a830-5638a5734d68,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/Mail /t REG_DWORD /v DisableAntiSpam /d 1 /f /reg:64,OUTLOOK_REGISTRY
+869e0d42-803e-46a8-992d-e2ac33042e9f,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Preferences /t REG_DWORD /v DoAging /d 0 /f /reg:64,OUTLOOK_REGISTRY
+86debb55-b70b-4c60-8dff-5dffb21c838e,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Preferences /t REG_DWORD /v DoAging /d 0 /f /reg:64,OUTLOOK_REGISTRY
+86e54556-9db4-4303-b2a2-a771e383baa9,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Preferences /t REG_DWORD /v DoAging /d 0 /f /reg:64,OUTLOOK_REGISTRY
+8815f561-8bf0-4126-a065-2a7a5bb1eebe,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Security /t REG_DWORD /v AdminSecurityMode /d 3 /f /reg:64,OUTLOOK_REGISTRY
+88c74de8-c41f-4b5a-aca3-f1774fe8b389,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Security /t REG_DWORD /v PromptOOMSend /d 2 /f /reg:64,OUTLOOK_REGISTRY
+8a8f87c4-e061-4d10-b941-c7931e4f2fd0,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/Mail /t REG_DWORD /v DisableAntiSpam /d 1 /f /reg:64,OUTLOOK_REGISTRY
+8b1be7c0-44ab-48df-9757-83e12951ba58,reg.exe,"reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/General /t REG_SZ /v PONT_STRING /d ""8,10,11,13,28,30,31,32,35,36,37,39,40,41,42,44,46,47,48,52,53,55,56,58,59,60,63,64,65,72,73,75,76,78,79,"" /f /reg:64",OUTLOOK_REGISTRY
+8b601792-0d99-4949-bb07-7e4d8a4e0675,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Search /t REG_DWORD /v DisableDownloadSearchPrompt /d 1 /f /reg:64,OUTLOOK_REGISTRY
+8ee4748c-5ab6-4ecf-beda-918ab871d1e7,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/Mail /t REG_DWORD /v DisableAntiSpam /d 1 /f /reg:64,OUTLOOK_REGISTRY
+902f278a-c8d1-445c-bd3d-b04490f5ed85,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/RSS /t REG_DWORD /v SyncToSysCFL /d 0 /f /reg:64,OUTLOOK_REGISTRY
+92f59098-7c63-4685-9565-28571d77c716,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/RSS /t REG_DWORD /v SyncToSysCFL /d 0 /f /reg:64,OUTLOOK_REGISTRY
+92f7bd3b-48d4-44b2-b92c-7e0e6bc30e92,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/RSS /t REG_DWORD /v Disable /d 1 /f /reg:64,OUTLOOK_REGISTRY
+93e33b40-8189-47f6-97fa-89429b454fdb,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/RSS /t REG_DWORD /v Disable /d 1 /f /reg:64,OUTLOOK_REGISTRY
+93ed63b5-bd53-402a-98c8-9513b032ccb8,reg.exe,"reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/General /t REG_SZ /v PONT_STRING /d ""8,10,11,13,28,30,31,32,35,36,37,39,40,41,42,44,46,47,48,52,53,55,56,58,59,60,63,64,65,72,73,75,76,78,79,"" /f /reg:64",OUTLOOK_REGISTRY
+95cee662-8cc3-4bcf-9b14-736137e91479,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/RSS /t REG_DWORD /v Disable /d 1 /f /reg:64,OUTLOOK_REGISTRY
+9629e5cb-1397-40d1-aac9-ba454de9385b,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ExcludeHttpsAutoDiscoverDomain /d 1 /f /reg:64,OUTLOOK_REGISTRY
+9774cda9-b0a5-47e1-8899-8a18561a6594,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Security /t REG_DWORD /v AdminSecurityMode /d 3 /f /reg:64,OUTLOOK_REGISTRY
+9bad6e26-dabd-4f42-8e63-22b1526df06c,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/Mail /t REG_DWORD /v DisableAntiSpam /d 1 /f /reg:64,OUTLOOK_REGISTRY
+a1ad36ad-4136-4690-8ae0-0cc19a0d2a08,reg.exe,"reg  add ""HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Cached Mode"" /t REG_DWORD /v Enable /d 0 /f /reg:64",OUTLOOK_REGISTRY
+a24892b2-0df6-4eb2-b488-2d694f67a47b,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Security /t REG_DWORD /v PromptOOMSend /d 2 /f /reg:64,OUTLOOK_REGISTRY
+a25bb35a-4169-45e5-b09b-0d4cab0d7855,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ExcludeSrvRecord /d 1 /f /reg:64,OUTLOOK_REGISTRY
+a2d27929-bed2-492f-9ce3-83dd6fcee501,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/RSS /t REG_DWORD /v SyncToSysCFL /d 0 /f /reg:64,OUTLOOK_REGISTRY
+a3a0a32a-a699-49a3-a99e-f319c9e243c8,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/Mail /t REG_DWORD /v DisableAntiSpam /d 1 /f /reg:64,OUTLOOK_REGISTRY
+a3a1eb9b-8fa9-4ba4-b89d-192bf5e424f9,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook /t REG_DWORD /v DisableAntiSpam /d 1 /f /reg:64,OUTLOOK_REGISTRY
+a4684e93-326a-4902-a33b-e13777978041,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Security /t REG_DWORD /v PromptOOMSend /d 2 /f /reg:64,OUTLOOK_REGISTRY
+a4fe264c-4b1d-4f97-9f03-6ba8e261693c,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/RSS /t REG_DWORD /v Disable /d 1 /f /reg:64,OUTLOOK_REGISTRY
+a915fd75-0a34-438b-8c7f-d3b4fe297f89,reg.exe,"reg  add ""HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Cached Mode"" /t REG_DWORD /v Enable /d 0 /f /reg:64",OUTLOOK_REGISTRY
+a929a310-dad9-4bee-ba09-2e7e0cf4fee5,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Security /t REG_DWORD /v PromptOOMSend /d 2 /f /reg:64,OUTLOOK_REGISTRY
+aafaced3-25f8-4f9a-8687-a2fa4c03bc58,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Preferences /t REG_DWORD /v DoAging /d 0 /f /reg:64,OUTLOOK_REGISTRY
+ab39cbff-9a49-4cad-bddc-5511e5a59830,reg.exe,"reg  add ""HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Cached Mode"" /t REG_DWORD /v Enable /d 0 /f /reg:64",OUTLOOK_REGISTRY
+ab4186da-a45b-49db-8bc3-0bf698141553,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Search /t REG_DWORD /v DisableDownloadSearchPrompt /d 1 /f /reg:64,OUTLOOK_REGISTRY
+ad7f69c5-0799-4d2a-b154-ce7d1770ddee,reg.exe,"reg  add ""HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Cached Mode"" /t REG_DWORD /v Enable /d 0 /f /reg:64",OUTLOOK_REGISTRY
+add6a582-0b4e-4f0c-a227-8abf6dd04581,reg.exe,"reg  add ""HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Cached Mode"" /t REG_DWORD /v Enable /d 0 /f /reg:64",OUTLOOK_REGISTRY
+b04211ac-47f0-4cd4-aa4e-b28346371b68,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ExcludeSrvRecord /d 1 /f /reg:64,OUTLOOK_REGISTRY
+b3430827-c7e9-433c-8b05-0d68c670c008,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Security /t REG_DWORD /v AdminSecurityMode /d 3 /f /reg:64,OUTLOOK_REGISTRY
+b4a15f9f-bcaf-49b3-a74f-3241c963eb7b,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook /t REG_DWORD /v DisableAntiSpam /d 1 /f /reg:64,OUTLOOK_REGISTRY
+b6bd0d3b-a71a-4cd3-9724-5feebd841bbe,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook /t REG_DWORD /v DisableAntiSpam /d 1 /f /reg:64,OUTLOOK_REGISTRY
+b7484aaa-3e3c-421b-b82c-4fe083fe7abc,reg.exe,"reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/General /t REG_SZ /v PONT_STRING /d ""8,10,11,13,28,30,31,32,35,36,37,39,40,41,42,44,46,47,48,52,53,55,56,58,59,60,63,64,65,72,73,75,76,78,79,"" /f /reg:64",OUTLOOK_REGISTRY
+b792c56b-8a53-461f-baea-5f45be5b09d1,reg.exe,"reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/General /t REG_SZ /v PONT_STRING /d ""8,10,11,13,28,30,31,32,35,36,37,39,40,41,42,44,46,47,48,52,53,55,56,58,59,60,63,64,65,72,73,75,76,78,79,"" /f /reg:64",OUTLOOK_REGISTRY
+bb0e1538-6964-4339-a3a7-9ef0fad7fdb1,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/RSS /t REG_DWORD /v Disable /d 1 /f /reg:64,OUTLOOK_REGISTRY
+bc972f77-723f-4740-a2df-29de9c297d37,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ExcludeHttpsAutoDiscoverDomain /d 1 /f /reg:64,OUTLOOK_REGISTRY
+bddf41a6-fc8f-452a-887f-fe7c46de03a1,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ExcludeHttpsAutoDiscoverDomain /d 1 /f /reg:64,OUTLOOK_REGISTRY
+bf20024a-1074-4b88-8f24-b8c2334d9315,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Security /t REG_DWORD /v AdminSecurityMode /d 3 /f /reg:64,OUTLOOK_REGISTRY
+c0cef067-4fb6-488f-a818-fadb623cc0de,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ExcludeHttpsAutoDiscoverDomain /d 1 /f /reg:64,OUTLOOK_REGISTRY
+c2c244e9-6649-4069-8020-183e079b1b87,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Security /t REG_DWORD /v PromptOOMSend /d 2 /f /reg:64,OUTLOOK_REGISTRY
+c49d8c1e-a2e8-4561-a487-31ee1db2d466,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Preferences /t REG_DWORD /v DoAging /d 0 /f /reg:64,OUTLOOK_REGISTRY
+c54034d9-3ec0-4bd8-8d73-7b915dbe5ecc,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Preferences /t REG_DWORD /v DoAging /d 0 /f /reg:64,OUTLOOK_REGISTRY
+c63b912a-a9f3-4519-b7d8-22fd5aea38f1,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ZeroConfigExchange /d 1 /f /reg:64,OUTLOOK_REGISTRY
+c673422c-c10d-4073-bcce-c98b3529e400,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Security /t REG_DWORD /v AdminSecurityMode /d 3 /f /reg:64,OUTLOOK_REGISTRY
+c70033e9-cf8b-4cfc-9665-e72900fe38aa,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Search /t REG_DWORD /v DisableDownloadSearchPrompt /d 1 /f /reg:64,OUTLOOK_REGISTRY
+c75dc9a2-8440-4e02-81f3-7f55cd784aa8,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/RSS /t REG_DWORD /v SyncToSysCFL /d 0 /f /reg:64,OUTLOOK_REGISTRY
+ca90e671-1856-47a2-94ce-297256e29837,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ExcludeHttpsAutoDiscoverDomain /d 1 /f /reg:64,OUTLOOK_REGISTRY
+caf6e675-f291-4e1f-9b0a-7728f2e9e063,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ExcludeHttpsAutoDiscoverDomain /d 1 /f /reg:64,OUTLOOK_REGISTRY
+cbfe5b47-c742-423d-b09e-eae6c064090e,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Search /t REG_DWORD /v DisableDownloadSearchPrompt /d 1 /f /reg:64,OUTLOOK_REGISTRY
+cc102e7b-59b9-4ecb-95f2-132c4392a012,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/RSS /t REG_DWORD /v Disable /d 1 /f /reg:64,OUTLOOK_REGISTRY
+cd8d9952-12f4-452d-abde-0fbb0ae7c33f,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/RSS /t REG_DWORD /v SyncToSysCFL /d 0 /f /reg:64,OUTLOOK_REGISTRY
+ce47d0ee-a5a6-4a57-b05d-2857ffbad6ca,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Security /t REG_DWORD /v AdminSecurityMode /d 3 /f /reg:64,OUTLOOK_REGISTRY
+cef3046a-ddb6-4f91-813d-c45f87a65b56,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/Mail /t REG_DWORD /v DisableAntiSpam /d 1 /f /reg:64,OUTLOOK_REGISTRY
+cf2dfe08-72f1-4356-9abe-5374574ee9e5,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook /t REG_DWORD /v DisableAntiSpam /d 1 /f /reg:64,OUTLOOK_REGISTRY
+d08d9acd-c923-47ce-8e84-03142423fd36,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ExcludeSrvRecord /d 1 /f /reg:64,OUTLOOK_REGISTRY
+d0b84a0e-f2ba-435c-9632-bb8c7cf6526f,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/RSS /t REG_DWORD /v Disable /d 1 /f /reg:64,OUTLOOK_REGISTRY
+d0e00edf-38be-4dc4-bf1d-03a5d117de33,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ExcludeHttpsAutoDiscoverDomain /d 1 /f /reg:64,OUTLOOK_REGISTRY
+d144b6ed-ab0f-4a15-b69a-3a2914bd5905,reg.exe,"reg  add ""HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Cached Mode"" /t REG_DWORD /v Enable /d 0 /f /reg:64",OUTLOOK_REGISTRY
+d167f374-9562-4635-a95f-fc142cbdefab,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/RSS /t REG_DWORD /v SyncToSysCFL /d 0 /f /reg:64,OUTLOOK_REGISTRY
+d1db9db0-5088-480d-8d97-10161b34475b,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Security /t REG_DWORD /v AdminSecurityMode /d 3 /f /reg:64,OUTLOOK_REGISTRY
+d23d2b36-dc44-4955-a957-2fd6eff444ca,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ZeroConfigExchange /d 1 /f /reg:64,OUTLOOK_REGISTRY
+d271390b-1cc0-4bd8-a579-e4ca351630da,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ExcludeSrvRecord /d 1 /f /reg:64,OUTLOOK_REGISTRY
+d35e459e-82a1-4b14-9ad7-cd0e95b8adc9,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Search /t REG_DWORD /v DisableDownloadSearchPrompt /d 1 /f /reg:64,OUTLOOK_REGISTRY
+d3817670-eac6-4ea2-9e08-f2fb87c71ba7,reg.exe,"""C:/Windows/System32/WScript.exe"" ""C:/ncr/outlook/invis.vbs"" C:/ncr/outlook/popup_keys_64bit.bat",OUTLOOK_REGISTRY
+d3e95740-0235-4465-a894-154b53d62f12,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ExcludeSrvRecord /d 1 /f /reg:64,OUTLOOK_REGISTRY
+d3fccb86-2786-4dd0-a224-0f2263a8481d,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Security /t REG_DWORD /v PromptOOMSend /d 2 /f /reg:64,OUTLOOK_REGISTRY
+d5488157-26a5-4a69-ad6a-a74fe45d3103,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Security /t REG_DWORD /v AdminSecurityMode /d 3 /f /reg:64,OUTLOOK_REGISTRY
+d839e1f4-a59a-4702-b41c-c16f4c7968f9,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Security /t REG_DWORD /v PromptOOMSend /d 2 /f /reg:64,OUTLOOK_REGISTRY
+da1c6cd5-7b15-41ea-ae50-3a4c62ddb081,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/RSS /t REG_DWORD /v SyncToSysCFL /d 0 /f /reg:64,OUTLOOK_REGISTRY
+db871b15-b33e-40d5-9974-d96a1b7f4886,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ExcludeHttpsAutoDiscoverDomain /d 1 /f /reg:64,OUTLOOK_REGISTRY
+dc16360e-78ce-4dda-9c46-58ead6befd9e,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/RSS /t REG_DWORD /v SyncToSysCFL /d 0 /f /reg:64,OUTLOOK_REGISTRY
+e04bf07b-c5aa-4784-a4e4-b5957e9c4aa2,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Search /t REG_DWORD /v DisableDownloadSearchPrompt /d 1 /f /reg:64,OUTLOOK_REGISTRY
+e30d3dfb-ad67-4006-8ffc-6140c09149aa,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/RSS /t REG_DWORD /v SyncToSysCFL /d 0 /f /reg:64,OUTLOOK_REGISTRY
+e3761508-7f6a-4185-ad52-64d6219074be,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Preferences /t REG_DWORD /v DoAging /d 0 /f /reg:64,OUTLOOK_REGISTRY
+e3cdbf46-8326-43a5-a939-15485179771f,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Security /t REG_DWORD /v AdminSecurityMode /d 3 /f /reg:64,OUTLOOK_REGISTRY
+e48b4494-9026-4db1-8d47-a4121eddce61,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ExcludeSrvRecord /d 1 /f /reg:64,OUTLOOK_REGISTRY
+e57600db-cf07-40bf-960b-6860e2dcc1c7,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/Mail /t REG_DWORD /v DisableAntiSpam /d 1 /f /reg:64,OUTLOOK_REGISTRY
+e57db3e2-cb53-4d41-a9b7-4be08e357299,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Security /t REG_DWORD /v PromptOOMSend /d 2 /f /reg:64,OUTLOOK_REGISTRY
+e5d3e8fb-cd87-4f26-916e-408a0c708fce,reg.exe,"reg  add ""HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Cached Mode"" /t REG_DWORD /v Enable /d 0 /f /reg:64",OUTLOOK_REGISTRY
+e78637a0-fb4a-4498-af4a-ce4be6ec9919,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/RSS /t REG_DWORD /v Disable /d 1 /f /reg:64,OUTLOOK_REGISTRY
+e7b03008-d370-4d73-b5ba-429b8f69db28,reg.exe,"reg  add ""HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Cached Mode"" /t REG_DWORD /v Enable /d 0 /f /reg:64",OUTLOOK_REGISTRY
+ea2557a4-78ab-4882-bed7-d0a5d0e7eee9,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/RSS /t REG_DWORD /v SyncToSysCFL /d 0 /f /reg:64,OUTLOOK_REGISTRY
+ea8200f6-7256-448f-8626-ea6815df3cd7,reg.exe,"reg  add ""HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Cached Mode"" /t REG_DWORD /v Enable /d 0 /f /reg:64",OUTLOOK_REGISTRY
+ed427b39-f254-476e-84e6-c05d67ae177d,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/RSS /t REG_DWORD /v SyncToSysCFL /d 0 /f /reg:64,OUTLOOK_REGISTRY
+f14b03a7-83a4-495d-866e-44d0965a154b,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ZeroConfigExchange /d 1 /f /reg:64,OUTLOOK_REGISTRY
+f1b9f54d-be81-4c17-a5a7-738eca890d39,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Search /t REG_DWORD /v DisableDownloadSearchPrompt /d 1 /f /reg:64,OUTLOOK_REGISTRY
+f2eb4ba2-6d97-40df-916e-7314a6f4d0d1,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/Mail /t REG_DWORD /v DisableAntiSpam /d 1 /f /reg:64,OUTLOOK_REGISTRY
+f9eaf3db-c46e-4643-9896-8c95dd40d29d,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ExcludeHttpsAutoDiscoverDomain /d 1 /f /reg:64,OUTLOOK_REGISTRY
+f9fadf89-cf49-4adc-a64f-fc3eab384ff2,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/RSS /t REG_DWORD /v SyncToSysCFL /d 0 /f /reg:64,OUTLOOK_REGISTRY
+fd98e442-b473-4118-888e-0a1f25477caa,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/Options/RSS /t REG_DWORD /v SyncToSysCFL /d 0 /f /reg:64,OUTLOOK_REGISTRY
+fdff5684-ebea-4343-8d83-1d2ecd5b4a0c,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ExcludeSrvRecord /d 1 /f /reg:64,OUTLOOK_REGISTRY
+fe6ec8a0-ce60-430f-9847-1fae6673f35d,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ExcludeSrvRecord /d 1 /f /reg:64,OUTLOOK_REGISTRY
+ff93be01-a4b1-4634-ae2f-956c52dc7cc7,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook /t REG_DWORD /v DisableAntiSpam /d 1 /f /reg:64,OUTLOOK_REGISTRY
+fffd2aa1-3e91-47e8-8d0d-714c3c78c3a3,reg.exe,reg  add HKEY_CURRENT_USER/Software/Microsoft/Office/15.0/Outlook/AutoDiscover /t REG_DWORD /v ExcludeHttpsAutoDiscoverDomain /d 1 /f /reg:64,OUTLOOK_REGISTRY
