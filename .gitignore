@@ -1,0 +1,13 @@
+# Dataset and generated reports
+optc_201/
+data/
+output/
+*.parquet
+*.zip
+
+# Python and local environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
